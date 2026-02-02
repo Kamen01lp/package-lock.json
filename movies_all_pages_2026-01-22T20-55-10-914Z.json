@@ -1,0 +1,2257 @@
+{
+  "name": "Result parser",
+  "total_pages": 5,
+  "total_movies": 250,
+  "result_movies": [
+    {
+      "title": "Интерстеллар",
+      "ratingPositon": "1",
+      "rating": "Рейтинг Кинопоиска 8.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/258687/",
+      "date_time": ", 2014, 2 ч 49 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.3. топ 250",
+      "description": "США • фантастика  Режиссёр: Кристофер Нолан"
+    },
+    {
+      "title": "1+1",
+      "ratingPositon": "2",
+      "rating": "Рейтинг Кинопоиска 8.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/535341/",
+      "date_time": ", 2011, 1 ч 52 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.2. топ 250",
+      "description": "Франция • драма  Режиссёр: Оливье Накаш"
+    },
+    {
+      "title": "Побег из Шоушенка",
+      "ratingPositon": "3",
+      "rating": "Рейтинг Кинопоиска 8.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/326/",
+      "date_time": ", 1994, 2 ч 22 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.2. топ 250",
+      "description": "США • драма  Режиссёр: Фрэнк Дарабонт"
+    },
+    {
+      "title": "Джентльмены",
+      "ratingPositon": "4",
+      "rating": "Рейтинг Кинопоиска 8.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1143242/",
+      "date_time": ", 2019, 1 ч 53 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.2. топ 250",
+      "description": "США • криминал  Режиссёр: Гай Ричи"
+    },
+    {
+      "title": "Зеленая миля",
+      "ratingPositon": "5",
+      "rating": "Рейтинг Кинопоиска 8.1. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/435/",
+      "date_time": ", 1999, 3 ч 9 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.1. топ 250",
+      "description": "США • драма  Режиссёр: Фрэнк Дарабонт"
+    },
+    {
+      "title": "Остров проклятых",
+      "ratingPositon": "6",
+      "rating": "Рейтинг Кинопоиска 8.1. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/397667/",
+      "date_time": ", 2009, 2 ч 18 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.1. топ 250",
+      "description": "США • триллер  Режиссёр: Мартин Скорсезе"
+    },
+    {
+      "title": "Форрест Гамп",
+      "ratingPositon": "7",
+      "rating": "Рейтинг Кинопоиска 8.0. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/448/",
+      "date_time": ", 1994, 2 ч 22 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.0. топ 250",
+      "description": "США • драма  Режиссёр: Роберт Земекис"
+    },
+    {
+      "title": "Терминатор 2: Судный день",
+      "ratingPositon": "8",
+      "rating": "Рейтинг Кинопоиска 8.0. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/444/",
+      "date_time": ", 1991, 2 ч 17 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.0. топ 250",
+      "description": "США • фантастика  Режиссёр: Джеймс Кэмерон"
+    },
+    {
+      "title": "Властелин колец: Возвращение короля",
+      "ratingPositon": "9",
+      "rating": "Рейтинг Кинопоиска 8.0. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/3498/",
+      "date_time": ", 2003, 3 ч 21 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.0. топ 250",
+      "description": "Новая Зеландия • фэнтези  Режиссёр: Питер Джексон"
+    },
+    {
+      "title": "Бойцовский клуб",
+      "ratingPositon": "10",
+      "rating": "Рейтинг Кинопоиска 8.0. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/361/",
+      "date_time": ", 1999, 2 ч 19 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.0. топ 250",
+      "description": "США • триллер  Режиссёр: Дэвид Финчер"
+    },
+    {
+      "title": "Зеленая книга",
+      "ratingPositon": "11",
+      "rating": "Рейтинг Кинопоиска 8.0. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1108577/",
+      "date_time": ", 2018, 2 ч 10 мин",
+      "countReviews": "Рейтинг Кинопоиска 8.0. топ 250",
+      "description": "США • биография  Режиссёр: Питер Фаррелли"
+    },
+    {
+      "title": "Унесённые призраками",
+      "ratingPositon": "12",
+      "rating": "Рейтинг Кинопоиска 7.9. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/370/",
+      "date_time": ", 2001, 2 ч 4 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.9. топ 250",
+      "description": "Япония • аниме  Режиссёр: Хаяо Миядзаки"
+    },
+    {
+      "title": "Начало",
+      "ratingPositon": "13",
+      "rating": "Рейтинг Кинопоиска 7.9. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/447301/",
+      "date_time": ", 2010, 2 ч 28 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.9. топ 250",
+      "description": "США • фантастика  Режиссёр: Кристофер Нолан"
+    },
+    {
+      "title": "Властелин колец: Братство кольца",
+      "ratingPositon": "14",
+      "rating": "Рейтинг Кинопоиска 7.9. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/328/",
+      "date_time": ", 2001, 2 ч 58 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.9. топ 250",
+      "description": "Новая Зеландия • фэнтези  Режиссёр: Питер Джексон"
+    },
+    {
+      "title": "Криминальное чтиво",
+      "ratingPositon": "15",
+      "rating": "Рейтинг Кинопоиска 7.9. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/342/",
+      "date_time": ", 1994, 2 ч 34 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.9. топ 250",
+      "description": "США • криминал  Режиссёр: Квентин Тарантино"
+    },
+    {
+      "title": "Властелин колец: Две крепости",
+      "ratingPositon": "16",
+      "rating": "Рейтинг Кинопоиска 7.8. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/312/",
+      "date_time": ", 2002, 2 ч 59 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.8. топ 250",
+      "description": "Новая Зеландия • фэнтези  Режиссёр: Питер Джексон"
+    },
+    {
+      "title": "Гладиатор",
+      "ratingPositon": "17",
+      "rating": "Рейтинг Кинопоиска 7.8. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/474/",
+      "date_time": ", 2000, 2 ч 35 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.8. топ 250",
+      "description": "США • история  Режиссёр: Ридли Скотт"
+    },
+    {
+      "title": "Волк с Уолл-стрит",
+      "ratingPositon": "18",
+      "rating": "Рейтинг Кинопоиска 7.8. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/462682/",
+      "date_time": ", 2013, 3 ч",
+      "countReviews": "Рейтинг Кинопоиска 7.8. топ 250",
+      "description": "США • драма  Режиссёр: Мартин Скорсезе"
+    },
+    {
+      "title": "Темный рыцарь",
+      "ratingPositon": "19",
+      "rating": "Рейтинг Кинопоиска 7.8. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/111543/",
+      "date_time": ", 2008, 2 ч 32 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.8. топ 250",
+      "description": "США • фантастика  Режиссёр: Кристофер Нолан"
+    },
+    {
+      "title": "Унесённые ветром",
+      "ratingPositon": "20",
+      "rating": "Рейтинг Кинопоиска 7.8. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/456/",
+      "date_time": ", 1939, 3 ч 42 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.8. топ 250",
+      "description": "США • мелодрама  Режиссёр: Виктор Флеминг"
+    },
+    {
+      "title": "Леон",
+      "ratingPositon": "21",
+      "rating": "Рейтинг Кинопоиска 7.8. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/389/",
+      "date_time": ", 1994, 2 ч 13 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.8. топ 250",
+      "description": "Франция • боевик  Режиссёр: Люк Бессон"
+    },
+    {
+      "title": "Список Шиндлера",
+      "ratingPositon": "22",
+      "rating": "Рейтинг Кинопоиска 7.8. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/329/",
+      "date_time": ", 1993, 3 ч 15 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.8. топ 250",
+      "description": "США • биография  Режиссёр: Стивен Спилберг"
+    },
+    {
+      "title": "Брат",
+      "ratingPositon": "23",
+      "rating": "Рейтинг Кинопоиска 7.8. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/41519/",
+      "date_time": "1997, 1 ч 36 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.8. топ 250",
+      "description": "Россия • драма  Режиссёр: Алексей Балабанов"
+    },
+    {
+      "title": "Собачье сердце",
+      "ratingPositon": "24",
+      "rating": "Рейтинг Кинопоиска 7.8. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/77335/",
+      "date_time": "1988, 2 ч 16 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.8. топ 250",
+      "description": "СССР • драма  Режиссёр: Владимир Бортко"
+    },
+    {
+      "title": "Тайна Коко",
+      "ratingPositon": "25",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/679486/",
+      "date_time": ", 2017, 1 ч 45 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "США • мультфильм  Режиссёр: Ли Анкрич"
+    },
+    {
+      "title": "Брат 2",
+      "ratingPositon": "26",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/41520/",
+      "date_time": "2000, 2 ч 7 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "Россия • боевик  Режиссёр: Алексей Балабанов"
+    },
+    {
+      "title": "Крестный отец",
+      "ratingPositon": "27",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/325/",
+      "date_time": ", 1972, 2 ч 55 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "США • драма  Режиссёр: Фрэнсис Форд Коппола"
+    },
+    {
+      "title": "Достучаться до небес",
+      "ratingPositon": "28",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/32898/",
+      "date_time": ", 1997, 1 ч 27 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "Германия • драма  Режиссёр: Томас Ян"
+    },
+    {
+      "title": "Пятый элемент",
+      "ratingPositon": "29",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/2656/",
+      "date_time": ", 1997, 2 ч 6 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "Франция • фантастика  Режиссёр: Люк Бессон"
+    },
+    {
+      "title": "Назад в будущее",
+      "ratingPositon": "30",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/476/",
+      "date_time": ", 1985, 1 ч 56 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "США • фантастика  Режиссёр: Роберт Земекис"
+    },
+    {
+      "title": "Шрэк",
+      "ratingPositon": "31",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/430/",
+      "date_time": ", 2001, 1 ч 30 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "США • мультфильм  Режиссёр: Эндрю Адамсон"
+    },
+    {
+      "title": "Большой куш",
+      "ratingPositon": "32",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/526/",
+      "date_time": ", 2000, 1 ч 44 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "Великобритания • криминал  Режиссёр: Гай Ричи"
+    },
+    {
+      "title": "В августе 44-го",
+      "ratingPositon": "33",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/41381/",
+      "date_time": "2001, 1 ч 58 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "Россия • военный  Режиссёр: Михаил Пташук"
+    },
+    {
+      "title": "Операция «Ы» и другие приключения Шурика",
+      "ratingPositon": "34",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/42782/",
+      "date_time": "1965, 1 ч 35 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "СССР • комедия  Режиссёр: Леонид Гайдай"
+    },
+    {
+      "title": "Поймай меня, если сможешь",
+      "ratingPositon": "35",
+      "rating": "Рейтинг Кинопоиска 7.7. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/324/",
+      "date_time": ", 2002, 2 ч 21 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.7. топ 250",
+      "description": "США • криминал  Режиссёр: Стивен Спилберг"
+    },
+    {
+      "title": "Деревья на асфальте",
+      "ratingPositon": "36",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/567118/",
+      "date_time": "1984, 1 ч 14 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "СССР • драма  Режиссёр: Владимир Колос"
+    },
+    {
+      "title": "Дангал",
+      "ratingPositon": "37",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/970882/",
+      "date_time": ", 2016, 2 ч 41 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "Индия • драма  Режиссёр: Нитеш Тивари"
+    },
+    {
+      "title": "Иди и смотри",
+      "ratingPositon": "38",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/42571/",
+      "date_time": "1985, 2 ч 16 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "СССР • драма  Режиссёр: Элем Климов"
+    },
+    {
+      "title": "Карты, деньги, два ствола",
+      "ratingPositon": "39",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/522/",
+      "date_time": ", 1998, 1 ч 47 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "Великобритания • боевик  Режиссёр: Гай Ричи"
+    },
+    {
+      "title": "Джанго освобожденный",
+      "ratingPositon": "40",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/586397/",
+      "date_time": ", 2012, 2 ч 45 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "США • вестерн  Режиссёр: Квентин Тарантино"
+    },
+    {
+      "title": "Бесславные ублюдки",
+      "ratingPositon": "41",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/9691/",
+      "date_time": ", 2009, 2 ч 33 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "Германия • боевик  Режиссёр: Квентин Тарантино"
+    },
+    {
+      "title": "Матрица",
+      "ratingPositon": "42",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/301/",
+      "date_time": ", 1999, 2 ч 16 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "США • фантастика  Режиссёр: Лана Вачовски"
+    },
+    {
+      "title": "Престиж",
+      "ratingPositon": "43",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/195334/",
+      "date_time": ", 2006, 2 ч 10 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "Великобритания • триллер  Режиссёр: Кристофер Нолан"
+    },
+    {
+      "title": "Хористы",
+      "ratingPositon": "44",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/51481/",
+      "date_time": ", 2004, 1 ч 35 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "Франция • драма  Режиссёр: Кристоф Барратье"
+    },
+    {
+      "title": "Титаник",
+      "ratingPositon": "45",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/2213/",
+      "date_time": ", 1997, 3 ч 14 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "США • мелодрама  Режиссёр: Джеймс Кэмерон"
+    },
+    {
+      "title": "Крик тишины",
+      "ratingPositon": "46",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1228407/",
+      "date_time": "2019, 1 ч 37 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "Россия • драма  Режиссёр: Владимир Потапов"
+    },
+    {
+      "title": "Девчата",
+      "ratingPositon": "47",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/44168/",
+      "date_time": "1961, 1 ч 32 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "СССР • мелодрама  Режиссёр: Юрий Чулюкин"
+    },
+    {
+      "title": "Отступники",
+      "ratingPositon": "48",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/81314/",
+      "date_time": ", 2006, 2 ч 31 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "США • криминал  Режиссёр: Мартин Скорсезе"
+    },
+    {
+      "title": "Пираты Карибского моря: Проклятие Черной жемчужины",
+      "ratingPositon": "49",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/4374/",
+      "date_time": ", 2003, 2 ч 23 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "США • фэнтези  Режиссёр: Гор Вербински"
+    },
+    {
+      "title": "Трасса 60",
+      "ratingPositon": "50",
+      "rating": "Рейтинг Кинопоиска 7.6. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/3563/",
+      "date_time": ", 2001, 1 ч 56 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.6. топ 250",
+      "description": "Канада • фэнтези  Режиссёр: Боб Гейл"
+    },
+    {
+      "title": "F1",
+      "ratingPositon": "51",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5003510/",
+      "date_time": ", 2025, 2 ч 35 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • драма  Режиссёр: Джозеф Косински"
+    },
+    {
+      "title": "Дело храбрых",
+      "ratingPositon": "52",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/965754/",
+      "date_time": ", 2017, 2 ч 14 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • драма  Режиссёр: Джозеф Косински"
+    },
+    {
+      "title": "Малышка на миллион",
+      "ratingPositon": "53",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/81297/",
+      "date_time": ", 2004, 2 ч 12 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • драма  Режиссёр: Клинт Иствуд"
+    },
+    {
+      "title": "Достать ножи",
+      "ratingPositon": "54",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1188529/",
+      "date_time": ", 2019, 2 ч 10 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • детектив  Режиссёр: Райан Джонсон"
+    },
+    {
+      "title": "Бриллиантовая рука",
+      "ratingPositon": "55",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/46225/",
+      "date_time": "1968, 1 ч 34 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "СССР • комедия  Режиссёр: Леонид Гайдай"
+    },
+    {
+      "title": "Брестская крепость",
+      "ratingPositon": "56",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/436263/",
+      "date_time": "2010, 2 ч 11 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Беларусь • военный  Режиссёр: Александр Котт"
+    },
+    {
+      "title": "...А зори здесь тихие",
+      "ratingPositon": "57",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/43395/",
+      "date_time": "1972, 2 ч 40 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "СССР • драма  Режиссёр: Станислав Ростоцкий"
+    },
+    {
+      "title": "Война",
+      "ratingPositon": "58",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/41431/",
+      "date_time": "2002, 2 ч",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Россия • боевик  Режиссёр: Алексей Балабанов"
+    },
+    {
+      "title": "Семь",
+      "ratingPositon": "59",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/377/",
+      "date_time": ", 1995, 2 ч 7 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • триллер  Режиссёр: Дэвид Финчер"
+    },
+    {
+      "title": "Атака Титанов: Последняя атака",
+      "ratingPositon": "60",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/6402838/",
+      "date_time": ", 2024, 2 ч 25 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Япония • аниме  Режиссёр: Дзюн Сисидо"
+    },
+    {
+      "title": "Пианист",
+      "ratingPositon": "61",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/355/",
+      "date_time": ", 2002, 2 ч 29 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Франция • драма  Режиссёр: Роман Полански"
+    },
+    {
+      "title": "Гарри Поттер и философский камень",
+      "ratingPositon": "62",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/689/",
+      "date_time": ", 2001, 2 ч 32 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Великобритания • фэнтези  Режиссёр: Крис Коламбус"
+    },
+    {
+      "title": "Хатико: Самый верный друг",
+      "ratingPositon": "63",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/387556/",
+      "date_time": ", 2008, 1 ч 29 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • драма  Режиссёр: Лассе Халльстрём"
+    },
+    {
+      "title": "Вторая жизнь Уве",
+      "ratingPositon": "64",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/848894/",
+      "date_time": ", 2015, 1 ч 56 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Швеция • драма  Режиссёр: Ханнес Холм"
+    },
+    {
+      "title": "Летят журавли",
+      "ratingPositon": "65",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/7724/",
+      "date_time": "1957, 1 ч 35 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "СССР • военный  Режиссёр: Михаил Калатозов"
+    },
+    {
+      "title": "Подольские курсанты",
+      "ratingPositon": "66",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1191022/",
+      "date_time": "2020, 2 ч 16 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Россия • военный  Режиссёр: Вадим Шмелев"
+    },
+    {
+      "title": "Дикий робот",
+      "ratingPositon": "67",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5457899/",
+      "date_time": ", 2024, 1 ч 42 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • мультфильм  Режиссёр: Крис Сандерс"
+    },
+    {
+      "title": "Апокалипсис",
+      "ratingPositon": "68",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/160977/",
+      "date_time": ", 2006, 2 ч 19 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • боевик  Режиссёр: Мэл Гибсон"
+    },
+    {
+      "title": "Кавказская пленница, или Новые приключения Шурика",
+      "ratingPositon": "69",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/44745/",
+      "date_time": "1966, 1 ч 22 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "СССР • комедия  Режиссёр: Леонид Гайдай"
+    },
+    {
+      "title": "Счастливое число Слевина",
+      "ratingPositon": "70",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/86326/",
+      "date_time": ", 2005, 1 ч 50 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • триллер  Режиссёр: Пол Макгиган"
+    },
+    {
+      "title": "Реквием по мечте",
+      "ratingPositon": "71",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/367/",
+      "date_time": ", 2000, 1 ч 42 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • драма  Режиссёр: Даррен Аронофски"
+    },
+    {
+      "title": "Омерзительная восьмерка",
+      "ratingPositon": "72",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/819101/",
+      "date_time": ", 2015, 2 ч 48 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • вестерн  Режиссёр: Квентин Тарантино"
+    },
+    {
+      "title": "Пеле: Рождение легенды",
+      "ratingPositon": "73",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/803422/",
+      "date_time": ", 2015, 1 ч 47 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • биография  Режиссёр: Джефф Цимбалист"
+    },
+    {
+      "title": "Огонь",
+      "ratingPositon": "74",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1183599/",
+      "date_time": "2020, 2 ч 11 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Россия • драма  Режиссёр: Алексей Нужный"
+    },
+    {
+      "title": "Балканский рубеж",
+      "ratingPositon": "75",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1000443/",
+      "date_time": "2019, 2 ч 31 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Россия • боевик  Режиссёр: Андрей Волгин"
+    },
+    {
+      "title": "Укрощение строптивого",
+      "ratingPositon": "76",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/63912/",
+      "date_time": ", 1980, 1 ч 47 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Италия • мелодрама  Режиссёр: Франко Кастеллано"
+    },
+    {
+      "title": "Паразиты",
+      "ratingPositon": "77",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1043758/",
+      "date_time": ", 2019, 2 ч 11 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "Корея Южная • драма  Режиссёр: Пон Джун-хо"
+    },
+    {
+      "title": "По соображениям совести",
+      "ratingPositon": "78",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/649917/",
+      "date_time": ", 2016, 2 ч 19 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • биография  Режиссёр: Мэл Гибсон"
+    },
+    {
+      "title": "Одержимость",
+      "ratingPositon": "79",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/725190/",
+      "date_time": ", 2013, 1 ч 46 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • драма  Режиссёр: Дэмьен Шазелл"
+    },
+    {
+      "title": "Шрэк 2",
+      "ratingPositon": "80",
+      "rating": "Рейтинг Кинопоиска 7.5. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5273/",
+      "date_time": ", 2004, 1 ч 33 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.5. топ 250",
+      "description": "США • мультфильм  Режиссёр: Эндрю Адамсон"
+    },
+    {
+      "title": "Судьба человека",
+      "ratingPositon": "81",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/44027/",
+      "date_time": "1959, 1 ч 37 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • драма  Режиссёр: Сергей Бондарчук"
+    },
+    {
+      "title": "Пожары",
+      "ratingPositon": "82",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/425400/",
+      "date_time": ", 2010, 2 ч 11 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Канада • драма  Режиссёр: Дени Вильнёв"
+    },
+    {
+      "title": "Кин-дза-дза!",
+      "ratingPositon": "83",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/44811/",
+      "date_time": "1986, 2 ч 15 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • фантастика  Режиссёр: Георгий Данелия"
+    },
+    {
+      "title": "Законопослушный гражданин",
+      "ratingPositon": "84",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/406408/",
+      "date_time": ", 2009, 1 ч 48 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • боевик  Режиссёр: Ф. Гэри Грей"
+    },
+    {
+      "title": "Шоу Трумана",
+      "ratingPositon": "85",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/4541/",
+      "date_time": ", 1998, 1 ч 43 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • драма  Режиссёр: Питер Уир"
+    },
+    {
+      "title": "Игры разума",
+      "ratingPositon": "86",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/530/",
+      "date_time": ", 2001, 2 ч 15 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • биография  Режиссёр: Рон Ховард"
+    },
+    {
+      "title": "Диодорова. Против течения",
+      "ratingPositon": "87",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/7605663/",
+      "date_time": "2024, 1 ч 33 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Россия • драма  Режиссёр: Сандал Баишев"
+    },
+    {
+      "title": "12 стульев",
+      "ratingPositon": "88",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/46789/",
+      "date_time": "1971, 2 ч 33 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • комедия  Режиссёр: Леонид Гайдай"
+    },
+    {
+      "title": "Адвокат дьявола",
+      "ratingPositon": "89",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/3797/",
+      "date_time": ", 1997, 2 ч 24 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • триллер  Режиссёр: Тейлор Хэкфорд"
+    },
+    {
+      "title": "Афоня",
+      "ratingPositon": "90",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/43423/",
+      "date_time": "1975, 1 ч 32 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • драма  Режиссёр: Георгий Данелия"
+    },
+    {
+      "title": "Догвилль",
+      "ratingPositon": "91",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/7226/",
+      "date_time": ", 2003, 2 ч 51 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Дания • триллер  Режиссёр: Ларс фон Триер"
+    },
+    {
+      "title": "Гарри Поттер и узник Азкабана",
+      "ratingPositon": "92",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/322/",
+      "date_time": ", 2004, 2 ч 22 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Великобритания • фэнтези  Режиссёр: Альфонсо Куарон"
+    },
+    {
+      "title": "Гонка",
+      "ratingPositon": "93",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/596125/",
+      "date_time": ", 2013, 2 ч 3 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Великобритания • спорт  Режиссёр: Рон Ховард"
+    },
+    {
+      "title": "Нэчжа побеждает Царя драконов",
+      "ratingPositon": "94",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/6944852/",
+      "date_time": ", 2025, 2 ч 24 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Китай • мультфильм  Режиссёр: Ян Юй"
+    },
+    {
+      "title": "Великолепная поездка",
+      "ratingPositon": "95",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/4542189/",
+      "date_time": ", 2022, 1 ч 31 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Франция • драма  Режиссёр: Кристиан Карион"
+    },
+    {
+      "title": "Жестокий романс",
+      "ratingPositon": "96",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/45314/",
+      "date_time": "1984, 2 ч 17 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • драма  Режиссёр: Эльдар Рязанов"
+    },
+    {
+      "title": "Ворошиловский стрелок",
+      "ratingPositon": "97",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/41442/",
+      "date_time": "1999, 1 ч 35 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Россия • драма  Режиссёр: Станислав Говорухин"
+    },
+    {
+      "title": "Планета Ка-Пэкс",
+      "ratingPositon": "98",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/723/",
+      "date_time": ", 2001, 2 ч",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Германия • фантастика  Режиссёр: Иэн Софтли"
+    },
+    {
+      "title": "12 лет рабства",
+      "ratingPositon": "99",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/606646/",
+      "date_time": ", 2013, 2 ч 13 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Великобритания • драма  Режиссёр: Стив МакКуин"
+    },
+    {
+      "title": "Такси",
+      "ratingPositon": "100",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/14349/",
+      "date_time": ", 1998, 1 ч 29 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Франция • боевик  Режиссёр: Жерар Пирес"
+    },
+    {
+      "title": "Области тьмы",
+      "ratingPositon": "101",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/462606/",
+      "date_time": ", 2011, 1 ч 45 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • триллер  Режиссёр: Нил Бёргер"
+    },
+    {
+      "title": "Мстители: Война бесконечности",
+      "ratingPositon": "102",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/843649/",
+      "date_time": ", 2018, 2 ч 29 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • фантастика  Режиссёр: Энтони Руссо"
+    },
+    {
+      "title": "Аватар",
+      "ratingPositon": "103",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/251733/",
+      "date_time": ", 2009, 2 ч 42 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • фантастика  Режиссёр: Джеймс Кэмерон"
+    },
+    {
+      "title": "Холодное лето пятьдесят третьего...",
+      "ratingPositon": "104",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/7660/",
+      "date_time": "1987, 1 ч 42 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • драма  Режиссёр: Александр Прошкин"
+    },
+    {
+      "title": "Самый быстрый Indian",
+      "ratingPositon": "105",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/81512/",
+      "date_time": ", 2005, 2 ч 7 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Новая Зеландия • драма  Режиссёр: Роджер Дональдсон"
+    },
+    {
+      "title": "Как приручить дракона",
+      "ratingPositon": "106",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5267432/",
+      "date_time": ", 2025, 2 ч 5 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • фэнтези  Режиссёр: Дин ДеБлуа"
+    },
+    {
+      "title": "Жизнь Дэвида Гейла",
+      "ratingPositon": "107",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/738/",
+      "date_time": ", 2002, 2 ч 10 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Великобритания • триллер  Режиссёр: Алан Паркер"
+    },
+    {
+      "title": "Не может быть!",
+      "ratingPositon": "108",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/46368/",
+      "date_time": "1975, 1 ч 32 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • мелодрама  Режиссёр: Леонид Гайдай"
+    },
+    {
+      "title": "Лучшее предложение",
+      "ratingPositon": "109",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/681849/",
+      "date_time": ", 2012, 2 ч 11 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Италия • триллер  Режиссёр: Джузеппе Торнаторе"
+    },
+    {
+      "title": "Белое солнце пустыни",
+      "ratingPositon": "110",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/46066/",
+      "date_time": "1969, 1 ч 24 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • боевик  Режиссёр: Владимир Мотыль"
+    },
+    {
+      "title": "Исчезнувшая",
+      "ratingPositon": "111",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/692861/",
+      "date_time": ", 2014, 2 ч 29 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • триллер  Режиссёр: Дэвид Финчер"
+    },
+    {
+      "title": "12 разгневанных мужчин",
+      "ratingPositon": "112",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/346/",
+      "date_time": ", 1956, 1 ч 36 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • драма  Режиссёр: Сидни Люмет"
+    },
+    {
+      "title": "Легенда №17",
+      "ratingPositon": "113",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/601564/",
+      "date_time": "2012, 2 ч 14 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Россия • биография  Режиссёр: Николай Лебедев"
+    },
+    {
+      "title": "Самая обаятельная и привлекательная",
+      "ratingPositon": "114",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/43602/",
+      "date_time": "1985, 1 ч 21 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • мелодрама  Режиссёр: Геральд Бежанов"
+    },
+    {
+      "title": "Алеша Попович и Тугарин Змей",
+      "ratingPositon": "115",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/81041/",
+      "date_time": "2004, 1 ч 19 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Россия • мультфильм  Режиссёр: Константин Бронзит"
+    },
+    {
+      "title": "Отель Мумбаи: Противостояние",
+      "ratingPositon": "116",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/958519/",
+      "date_time": ", 2018, 2 ч 3 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • боевик  Режиссёр: Энтони Марас"
+    },
+    {
+      "title": "Лекарь: Ученик Авиценны",
+      "ratingPositon": "117",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/645276/",
+      "date_time": ", 2013, 2 ч 35 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Германия • приключения  Режиссёр: Филипп Штёльцль"
+    },
+    {
+      "title": "Мстители: Финал",
+      "ratingPositon": "118",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/843650/",
+      "date_time": ", 2019, 3 ч 1 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • фантастика  Режиссёр: Энтони Руссо"
+    },
+    {
+      "title": "Дурак",
+      "ratingPositon": "119",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/808639/",
+      "date_time": "2014, 1 ч 56 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Россия • драма  Режиссёр: Юрий Быков"
+    },
+    {
+      "title": "Шерлок Холмс и доктор Ватсон: Кровавая надпись",
+      "ratingPositon": "120",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/77265/",
+      "date_time": "1979, 1 ч 6 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • криминал  Режиссёр: Игорь Масленников"
+    },
+    {
+      "title": "Поток",
+      "ratingPositon": "121",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/4502606/",
+      "date_time": ", 2024, 1 ч 25 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Латвия • мультфильм  Режиссёр: Гинтс Зильбалодис"
+    },
+    {
+      "title": "Невозможное",
+      "ratingPositon": "122",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/518037/",
+      "date_time": ", 2012, 1 ч 49 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "Испания • драма  Режиссёр: Хуан Антонио Байона"
+    },
+    {
+      "title": "Ла-Ла Ленд",
+      "ratingPositon": "123",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/841081/",
+      "date_time": ", 2016, 2 ч 8 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • мюзикл  Режиссёр: Дэмьен Шазелл"
+    },
+    {
+      "title": "Один дома",
+      "ratingPositon": "124",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/8124/",
+      "date_time": ", 1990, 1 ч 43 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • комедия  Режиссёр: Крис Коламбус"
+    },
+    {
+      "title": "Мимино",
+      "ratingPositon": "125",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/46638/",
+      "date_time": "1977, 1 ч 32 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "СССР • драма  Режиссёр: Георгий Данелия"
+    },
+    {
+      "title": "Пираты Карибского моря: Сундук мертвеца",
+      "ratingPositon": "126",
+      "rating": "Рейтинг Кинопоиска 7.4. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/63991/",
+      "date_time": ", 2006, 2 ч 31 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.4. топ 250",
+      "description": "США • фэнтези  Режиссёр: Гор Вербински"
+    },
+    {
+      "title": "Троя",
+      "ratingPositon": "127",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/3442/",
+      "date_time": ", 2004, 2 ч 43 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • боевик  Режиссёр: Вольфганг Петерсен"
+    },
+    {
+      "title": "Король говорит!",
+      "ratingPositon": "128",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/485311/",
+      "date_time": ", 2010, 1 ч 58 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Том Хупер"
+    },
+    {
+      "title": "Принцесса Мононоке",
+      "ratingPositon": "129",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/441/",
+      "date_time": ", 1997, 2 ч 13 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Япония • аниме  Режиссёр: Хаяо Миядзаки"
+    },
+    {
+      "title": "Приключения Шерлока Холмса и доктора Ватсона: Король шантажа",
+      "ratingPositon": "130",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/368936/",
+      "date_time": "1980, 1 ч 3 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "СССР • криминал  Режиссёр: Игорь Масленников"
+    },
+    {
+      "title": "Гарри Поттер и Тайная комната",
+      "ratingPositon": "131",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/688/",
+      "date_time": ", 2002, 2 ч 41 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Великобритания • фэнтези  Режиссёр: Крис Коламбус"
+    },
+    {
+      "title": "Одна жизнь",
+      "ratingPositon": "132",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5105855/",
+      "date_time": ", 2023, 1 ч 49 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Великобритания • драма  Режиссёр: Джеймс Хоуз"
+    },
+    {
+      "title": "Приключения Паддингтона 2",
+      "ratingPositon": "133",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/906042/",
+      "date_time": ", 2017, 1 ч 43 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Франция • фэнтези  Режиссёр: Пол Кинг"
+    },
+    {
+      "title": "Миллионер из трущоб",
+      "ratingPositon": "134",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/413362/",
+      "date_time": ", 2008, 2 ч",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Великобритания • криминал  Режиссёр: Дэнни Бойл"
+    },
+    {
+      "title": "Ford против Ferrari",
+      "ratingPositon": "135",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/835086/",
+      "date_time": ", 2019, 2 ч 32 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • биография  Режиссёр: Джеймс Мэнголд"
+    },
+    {
+      "title": "Крестный отец 2",
+      "ratingPositon": "136",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/327/",
+      "date_time": ", 1974, 3 ч 22 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Фрэнсис Форд Коппола"
+    },
+    {
+      "title": "Молчание ягнят",
+      "ratingPositon": "137",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/345/",
+      "date_time": ", 1990, 1 ч 58 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • триллер  Режиссёр: Джонатан Демме"
+    },
+    {
+      "title": "Дело Коллини",
+      "ratingPositon": "138",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1179501/",
+      "date_time": ", 2019, 2 ч 3 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Германия • детектив  Режиссёр: Марко Кройцпайнтнер"
+    },
+    {
+      "title": "Граф Монте-Кристо",
+      "ratingPositon": "139",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5452393/",
+      "date_time": ", 2024, 2 ч 58 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Франция • триллер  Режиссёр: Александр де Ла Пательер"
+    },
+    {
+      "title": "Призрак в доспехах",
+      "ratingPositon": "140",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/8228/",
+      "date_time": ", 1995, 1 ч 22 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Япония • аниме  Режиссёр: Мамору Осии"
+    },
+    {
+      "title": "Страсти Христовы",
+      "ratingPositon": "141",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/3707/",
+      "date_time": ", 2004, 2 ч 7 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Мэл Гибсон"
+    },
+    {
+      "title": "Общество мертвых поэтов",
+      "ratingPositon": "142",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/4996/",
+      "date_time": ", 1989, 2 ч 8 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Питер Уир"
+    },
+    {
+      "title": "Вокзал для двоих",
+      "ratingPositon": "143",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/45822/",
+      "date_time": "1982, 2 ч 21 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "СССР • драма  Режиссёр: Эльдар Рязанов"
+    },
+    {
+      "title": "Пролетая над гнездом кукушки",
+      "ratingPositon": "144",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/336/",
+      "date_time": ", 1975, 2 ч 13 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Милош Форман"
+    },
+    {
+      "title": "Звёздные войны: Эпизод 3 – Месть ситхов",
+      "ratingPositon": "145",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5619/",
+      "date_time": ", 2005, 2 ч 20 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • фантастика  Режиссёр: Джордж Лукас"
+    },
+    {
+      "title": "Загадочная история Бенджамина Баттона",
+      "ratingPositon": "146",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/81555/",
+      "date_time": ", 2008, 2 ч 46 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Дэвид Финчер"
+    },
+    {
+      "title": "Век Адалин",
+      "ratingPositon": "147",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/522876/",
+      "date_time": ", 2015, 1 ч 53 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Ли Толанд Кригер"
+    },
+    {
+      "title": "Олдбой",
+      "ratingPositon": "148",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/75871/",
+      "date_time": ", 2003, 2 ч",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Корея Южная • триллер  Режиссёр: Пак Чхан-ук"
+    },
+    {
+      "title": "Темный рыцарь: Возрождение легенды",
+      "ratingPositon": "149",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/437410/",
+      "date_time": ", 2012, 2 ч 45 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • фантастика  Режиссёр: Кристофер Нолан"
+    },
+    {
+      "title": "Отель «Гранд Будапешт»",
+      "ratingPositon": "150",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/683999/",
+      "date_time": ", 2014, 1 ч 40 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • комедия  Режиссёр: Уэс Андерсон"
+    },
+    {
+      "title": "Гарри Поттер и Дары Смерти: Часть II",
+      "ratingPositon": "151",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/407636/",
+      "date_time": ", 2011, 2 ч 10 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Великобритания • фэнтези  Режиссёр: Дэвид Йейтс"
+    },
+    {
+      "title": "Пальма",
+      "ratingPositon": "152",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1142206/",
+      "date_time": "2020, 1 ч 50 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Россия • семейный  Режиссёр: Александр Домогаров мл."
+    },
+    {
+      "title": "Сводишь с ума",
+      "ratingPositon": "153",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/6103378/",
+      "date_time": "2025, 1 ч 39 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Россия • комедия  Режиссёр: Дарья Лебедева"
+    },
+    {
+      "title": "Железный человек",
+      "ratingPositon": "154",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/61237/",
+      "date_time": ", 2008, 2 ч 6 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • фантастика  Режиссёр: Джон Фавро"
+    },
+    {
+      "title": "Боб Тревино поставил лайк",
+      "ratingPositon": "155",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/7144323/",
+      "date_time": ", 2024, 1 ч 41 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Трейси Леймон"
+    },
+    {
+      "title": "Эффект бабочки",
+      "ratingPositon": "156",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5167/",
+      "date_time": ", 2003, 1 ч 53 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • фантастика  Режиссёр: Эрик Бресс"
+    },
+    {
+      "title": "Семьянин",
+      "ratingPositon": "157",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/664/",
+      "date_time": ", 2000, 2 ч 5 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • фэнтези  Режиссёр: Бретт Ратнер"
+    },
+    {
+      "title": "Чудо",
+      "ratingPositon": "158",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/722951/",
+      "date_time": ", 2017, 1 ч 53 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Стивен Чбоски"
+    },
+    {
+      "title": "Опасная игра Слоун",
+      "ratingPositon": "159",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/933307/",
+      "date_time": ", 2016, 2 ч 12 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Джон Мэдден"
+    },
+    {
+      "title": "Гордость и предубеждение",
+      "ratingPositon": "160",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/81733/",
+      "date_time": ", 2005, 2 ч 9 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Великобритания • драма  Режиссёр: Джо Райт"
+    },
+    {
+      "title": "Три плюс два",
+      "ratingPositon": "161",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/46792/",
+      "date_time": "1963, 1 ч 39 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "СССР • мелодрама  Режиссёр: Генрих Оганисян"
+    },
+    {
+      "title": "Искупление",
+      "ratingPositon": "162",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/255611/",
+      "date_time": ", 2007, 2 ч",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Великобритания • драма  Режиссёр: Джо Райт"
+    },
+    {
+      "title": "Особенности национальной охоты",
+      "ratingPositon": "163",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/7653/",
+      "date_time": "1995, 1 ч 33 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Россия • комедия  Режиссёр: Александр Рогожкин"
+    },
+    {
+      "title": "Назад в будущее 2",
+      "ratingPositon": "164",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5502/",
+      "date_time": ", 1989, 1 ч 48 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • фантастика  Режиссёр: Роберт Земекис"
+    },
+    {
+      "title": "Красота по-американски",
+      "ratingPositon": "165",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/351/",
+      "date_time": ", 1999, 2 ч 2 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Сэм Мендес"
+    },
+    {
+      "title": "В погоне за счастьем",
+      "ratingPositon": "166",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/104938/",
+      "date_time": ", 2006, 1 ч 57 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Габриэле Муччино"
+    },
+    {
+      "title": "Игра в имитацию",
+      "ratingPositon": "167",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/635772/",
+      "date_time": ", 2014, 1 ч 54 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • биография  Режиссёр: Мортен Тильдум"
+    },
+    {
+      "title": "Чужой",
+      "ratingPositon": "168",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/386/",
+      "date_time": ", 1979, 1 ч 56 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Великобритания • ужасы  Режиссёр: Ридли Скотт"
+    },
+    {
+      "title": "Дневник памяти",
+      "ratingPositon": "169",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/3561/",
+      "date_time": ", 2004, 2 ч 4 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Ник Кассаветис"
+    },
+    {
+      "title": "Гарри Поттер и Кубок огня",
+      "ratingPositon": "170",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/8408/",
+      "date_time": ", 2005, 2 ч 37 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Великобритания • фэнтези  Режиссёр: Майк Ньюэлл"
+    },
+    {
+      "title": "Ученик чудовища",
+      "ratingPositon": "171",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/885317/",
+      "date_time": ", 2015, 1 ч 59 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Япония • аниме  Режиссёр: Мамору Хосода"
+    },
+    {
+      "title": "Славные парни",
+      "ratingPositon": "172",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/350/",
+      "date_time": ", 1990, 2 ч 20 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Мартин Скорсезе"
+    },
+    {
+      "title": "Мотылёк",
+      "ratingPositon": "173",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/939411/",
+      "date_time": ", 2017, 2 ч 13 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • криминал  Режиссёр: Михаэль Ноер"
+    },
+    {
+      "title": "Покровские ворота",
+      "ratingPositon": "174",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/77203/",
+      "date_time": "1982, 2 ч 20 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "СССР • мюзикл  Режиссёр: Михаил Козаков"
+    },
+    {
+      "title": "Сталкер",
+      "ratingPositon": "175",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/43970/",
+      "date_time": "1979, 2 ч 43 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "СССР • фантастика  Режиссёр: Андрей Тарковский"
+    },
+    {
+      "title": "Старикам тут не место",
+      "ratingPositon": "176",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/195434/",
+      "date_time": ", 2007, 2 ч 2 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • триллер  Режиссёр: Итан Коэн"
+    },
+    {
+      "title": "Вам и не снилось...",
+      "ratingPositon": "177",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/45660/",
+      "date_time": "1980, 1 ч 26 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "СССР • драма  Режиссёр: Илья Фрэз"
+    },
+    {
+      "title": "Игра",
+      "ratingPositon": "178",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/12198/",
+      "date_time": ", 1997, 2 ч 9 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • триллер  Режиссёр: Дэвид Финчер"
+    },
+    {
+      "title": "Нечто",
+      "ratingPositon": "179",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/8366/",
+      "date_time": ", 1982, 1 ч 49 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • ужасы  Режиссёр: Джон Карпентер"
+    },
+    {
+      "title": "Роднина",
+      "ratingPositon": "180",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5089019/",
+      "date_time": "2025, 2 ч 14 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "Россия • спорт  Режиссёр: Константин Статский"
+    },
+    {
+      "title": "Американская история X",
+      "ratingPositon": "181",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/382/",
+      "date_time": ", 1998, 1 ч 59 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • драма  Режиссёр: Тони Кэй"
+    },
+    {
+      "title": "Пираты Карибского моря: На краю света",
+      "ratingPositon": "182",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/102124/",
+      "date_time": ", 2007, 2 ч 49 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • приключения  Режиссёр: Гор Вербински"
+    },
+    {
+      "title": "Выстрел в пустоту",
+      "ratingPositon": "183",
+      "rating": "Рейтинг Кинопоиска 7.3. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/910353/",
+      "date_time": ", 2015, 2 ч",
+      "countReviews": "Рейтинг Кинопоиска 7.3. топ 250",
+      "description": "США • криминал  Режиссёр: Рик Роман Во"
+    },
+    {
+      "title": "Твоё имя",
+      "ratingPositon": "184",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/958722/",
+      "date_time": ", 2016, 1 ч 50 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Япония • аниме  Режиссёр: Макото Синкай"
+    },
+    {
+      "title": "Убить Билла",
+      "ratingPositon": "185",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/2717/",
+      "date_time": ", 2003, 1 ч 51 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • боевик  Режиссёр: Квентин Тарантино"
+    },
+    {
+      "title": "Шестое чувство",
+      "ratingPositon": "186",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/395/",
+      "date_time": ", 1999, 1 ч 47 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • детектив  Режиссёр: М. Найт Шьямалан"
+    },
+    {
+      "title": "Тот самый Мюнхгаузен",
+      "ratingPositon": "187",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/77283/",
+      "date_time": "1979, 2 ч 14 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • фэнтези  Режиссёр: Марк Захаров"
+    },
+    {
+      "title": "Бронкская история",
+      "ratingPositon": "188",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/7466/",
+      "date_time": ", 1993, 2 ч 1 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Роберт Де Ниро"
+    },
+    {
+      "title": "Охота",
+      "ratingPositon": "189",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/647671/",
+      "date_time": ", 2012, 1 ч 55 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Дания • драма  Режиссёр: Томас Винтерберг"
+    },
+    {
+      "title": "Таксист",
+      "ratingPositon": "190",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1008113/",
+      "date_time": ", 2017, 2 ч 17 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Корея Южная • история  Режиссёр: Чан Хун"
+    },
+    {
+      "title": "Акира",
+      "ratingPositon": "191",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/8224/",
+      "date_time": ", 1987, 2 ч 4 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Япония • аниме  Режиссёр: Кацухиро Отомо"
+    },
+    {
+      "title": "Иллюзия обмана",
+      "ratingPositon": "192",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/522892/",
+      "date_time": ", 2013, 1 ч 55 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • криминал  Режиссёр: Луи Летерье"
+    },
+    {
+      "title": "Экипаж",
+      "ratingPositon": "193",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/839818/",
+      "date_time": "2016, 2 ч 18 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Россия • драма  Режиссёр: Николай Лебедев"
+    },
+    {
+      "title": "Группа крови",
+      "ratingPositon": "194",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5364887/",
+      "date_time": "2025, 1 ч 38 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Россия • военный  Режиссёр: Максим Бриус"
+    },
+    {
+      "title": "Белая птица: Новое чудо",
+      "ratingPositon": "195",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/4384109/",
+      "date_time": ", 2023, 2 ч 1 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Марк Форстер"
+    },
+    {
+      "title": "Воин",
+      "ratingPositon": "196",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/442568/",
+      "date_time": ", 2011, 2 ч 20 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Гэвин О’Коннор"
+    },
+    {
+      "title": "Человек-паук",
+      "ratingPositon": "197",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/838/",
+      "date_time": ", 2002, 2 ч 1 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • фантастика  Режиссёр: Сэм Рэйми"
+    },
+    {
+      "title": "Освобождение: Огненная дуга",
+      "ratingPositon": "198",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/94296/",
+      "date_time": "1968, 1 ч 33 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • драма  Режиссёр: Юрий Озеров"
+    },
+    {
+      "title": "Прислуга",
+      "ratingPositon": "199",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/470553/",
+      "date_time": ", 2011, 2 ч 26 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Тейт Тейлор"
+    },
+    {
+      "title": "Белорусский вокзал",
+      "ratingPositon": "200",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/46063/",
+      "date_time": "1970, 1 ч 35 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • драма  Режиссёр: Андрей Смирнов"
+    },
+    {
+      "title": "Амели",
+      "ratingPositon": "201",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/341/",
+      "date_time": ", 2001, 2 ч 2 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Франция • мелодрама  Режиссёр: Жан-Пьер Жёне"
+    },
+    {
+      "title": "Десять негритят",
+      "ratingPositon": "202",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/44156/",
+      "date_time": "1987, 2 ч 10 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • криминал  Режиссёр: Станислав Говорухин"
+    },
+    {
+      "title": "Константин: Повелитель тьмы",
+      "ratingPositon": "203",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/3793/",
+      "date_time": ", 2005, 2 ч 1 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • фэнтези  Режиссёр: Фрэнсис Лоуренс"
+    },
+    {
+      "title": "На войне как на войне",
+      "ratingPositon": "204",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/46285/",
+      "date_time": "1968, 1 ч 30 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • военный  Режиссёр: Виктор Трегубович"
+    },
+    {
+      "title": "Хоббит: Нежданное путешествие",
+      "ratingPositon": "205",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/278522/",
+      "date_time": ", 2012, 2 ч 49 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Новая Зеландия • фэнтези  Режиссёр: Питер Джексон"
+    },
+    {
+      "title": "Приключения Шерлока Холмса и доктора Ватсона: Охота на тигра",
+      "ratingPositon": "206",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/368937/",
+      "date_time": "1980, 1 ч 5 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • криминал  Режиссёр: Игорь Масленников"
+    },
+    {
+      "title": "Выживший",
+      "ratingPositon": "207",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/522941/",
+      "date_time": ", 2015, 2 ч 36 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • приключения  Режиссёр: Алехандро Гонсалес Иньярриту"
+    },
+    {
+      "title": "Три билборда на границе Эббинга, Миссури",
+      "ratingPositon": "208",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/944098/",
+      "date_time": ", 2017, 1 ч 55 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Великобритания • драма  Режиссёр: Мартин Макдона"
+    },
+    {
+      "title": "Курьер",
+      "ratingPositon": "209",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/45028/",
+      "date_time": "1986, 1 ч 28 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • драма  Режиссёр: Карен Шахназаров"
+    },
+    {
+      "title": "Калина красная",
+      "ratingPositon": "210",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/44691/",
+      "date_time": "1973, 1 ч 50 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • драма  Режиссёр: Василий Шукшин"
+    },
+    {
+      "title": "Вечное сияние чистого разума",
+      "ratingPositon": "211",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5492/",
+      "date_time": ", 2004, 1 ч 48 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • мелодрама  Режиссёр: Мишель Гондри"
+    },
+    {
+      "title": "Изгой",
+      "ratingPositon": "212",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/627/",
+      "date_time": ", 2000, 2 ч 23 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Роберт Земекис"
+    },
+    {
+      "title": "Шерлок Холмс и доктор Ватсон: Смертельная схватка",
+      "ratingPositon": "213",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/354799/",
+      "date_time": "1980, 1 ч 4 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • криминал  Режиссёр: Игорь Масленников"
+    },
+    {
+      "title": "Спасти рядового Райана",
+      "ratingPositon": "214",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/371/",
+      "date_time": ", 1998, 2 ч 49 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • военный  Режиссёр: Стивен Спилберг"
+    },
+    {
+      "title": "Нефть",
+      "ratingPositon": "215",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/196604/",
+      "date_time": ", 2007, 2 ч 38 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Пол Томас Андерсон"
+    },
+    {
+      "title": "О чём говорят мужчины",
+      "ratingPositon": "216",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/468102/",
+      "date_time": "2010, 1 ч 33 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Россия • комедия  Режиссёр: Дмитрий Дьяченко"
+    },
+    {
+      "title": "Римские каникулы",
+      "ratingPositon": "217",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/497/",
+      "date_time": ", 1953, 1 ч 58 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Уильям Уайлер"
+    },
+    {
+      "title": "Пленницы",
+      "ratingPositon": "218",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/455194/",
+      "date_time": ", 2013, 2 ч 33 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • триллер  Режиссёр: Дени Вильнёв"
+    },
+    {
+      "title": "Джокер",
+      "ratingPositon": "219",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1048334/",
+      "date_time": ", 2019, 2 ч 2 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Тодд Филлипс"
+    },
+    {
+      "title": "Невидимый гость",
+      "ratingPositon": "220",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/959365/",
+      "date_time": ", 2016, 1 ч 46 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Испания • триллер  Режиссёр: Ориол Паоло"
+    },
+    {
+      "title": "Игрушка",
+      "ratingPositon": "221",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/57004/",
+      "date_time": ", 1976, 1 ч 35 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Франция • драма  Режиссёр: Франсис Вебер"
+    },
+    {
+      "title": "Берегись автомобиля",
+      "ratingPositon": "222",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/46089/",
+      "date_time": "1966, 1 ч 34 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • криминал  Режиссёр: Эльдар Рязанов"
+    },
+    {
+      "title": "Терминатор",
+      "ratingPositon": "223",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/507/",
+      "date_time": ", 1984, 1 ч 48 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • фантастика  Режиссёр: Джеймс Кэмерон"
+    },
+    {
+      "title": "Один день",
+      "ratingPositon": "224",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/495518/",
+      "date_time": ", 2011, 1 ч 43 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Лоне Шерфиг"
+    },
+    {
+      "title": "Иллюзионист",
+      "ratingPositon": "225",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/102198/",
+      "date_time": ", 2005, 1 ч 50 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Нил Бёргер"
+    },
+    {
+      "title": "Умница Уилл Хантинг",
+      "ratingPositon": "226",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/539/",
+      "date_time": ", 1997, 2 ч 6 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Гас Ван Сент"
+    },
+    {
+      "title": "Лицо со шрамом",
+      "ratingPositon": "227",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/4695/",
+      "date_time": ", 1983, 2 ч 50 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Брайан Де Пальма"
+    },
+    {
+      "title": "Чего хотят женщины",
+      "ratingPositon": "228",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/880/",
+      "date_time": ", 2000, 2 ч 7 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • мелодрама  Режиссёр: Нэнси Майерс"
+    },
+    {
+      "title": "Казино",
+      "ratingPositon": "229",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/2494/",
+      "date_time": ", 1995, 2 ч 51 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Мартин Скорсезе"
+    },
+    {
+      "title": "Бесподобный мистер Фокс",
+      "ratingPositon": "230",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/86621/",
+      "date_time": ", 2009, 1 ч 27 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • мультфильм  Режиссёр: Уэс Андерсон"
+    },
+    {
+      "title": "Марли и я",
+      "ratingPositon": "231",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/279850/",
+      "date_time": ", 2008, 1 ч 51 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Дэвид Фрэнкел"
+    },
+    {
+      "title": "Бегущий по лезвию 2049",
+      "ratingPositon": "232",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/589290/",
+      "date_time": ", 2017, 2 ч 44 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • фантастика  Режиссёр: Дени Вильнёв"
+    },
+    {
+      "title": "Люди в чёрном",
+      "ratingPositon": "233",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1091/",
+      "date_time": ", 1997, 1 ч 38 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • фантастика  Режиссёр: Барри Зонненфельд"
+    },
+    {
+      "title": "Темные воды",
+      "ratingPositon": "234",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1228069/",
+      "date_time": ", 2019, 2 ч 6 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Тодд Хейнс"
+    },
+    {
+      "title": "Бешеные псы",
+      "ratingPositon": "235",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/394/",
+      "date_time": ", 1991, 1 ч 40 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • криминал  Режиссёр: Квентин Тарантино"
+    },
+    {
+      "title": "Запах женщины",
+      "ratingPositon": "236",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/4871/",
+      "date_time": ", 1992, 2 ч 36 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • драма  Режиссёр: Мартин Брест"
+    },
+    {
+      "title": "День сурка",
+      "ratingPositon": "237",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/527/",
+      "date_time": ", 1993, 1 ч 41 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • фэнтези  Режиссёр: Харольд Рэмис"
+    },
+    {
+      "title": "Схватка",
+      "ratingPositon": "238",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/571/",
+      "date_time": ", 1995, 2 ч 51 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • боевик  Режиссёр: Майкл Манн"
+    },
+    {
+      "title": "Земмельвейс",
+      "ratingPositon": "239",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5069690/",
+      "date_time": ", 2023, 2 ч 7 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Венгрия • драма  Режиссёр: Лайош Кольтаи"
+    },
+    {
+      "title": "Нюрнберг. Многомерность зла",
+      "ratingPositon": "240",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/5396727/",
+      "date_time": "2023, 2 ч 39 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Россия • драма  Режиссёр: Алекс Плат"
+    },
+    {
+      "title": "Гнев",
+      "ratingPositon": "241",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/6889/",
+      "date_time": ", 2004, 2 ч 26 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • боевик  Режиссёр: Тони Скотт"
+    },
+    {
+      "title": "Такси 2",
+      "ratingPositon": "242",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/854/",
+      "date_time": ", 2000, 1 ч 28 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Франция • боевик  Режиссёр: Жерар Кравчик"
+    },
+    {
+      "title": "Храброе сердце",
+      "ratingPositon": "243",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/399/",
+      "date_time": ", 1995, 2 ч 58 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • история  Режиссёр: Мэл Гибсон"
+    },
+    {
+      "title": "Лило и Стич",
+      "ratingPositon": "244",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/740/",
+      "date_time": ", 2002, 1 ч 25 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • мультфильм  Режиссёр: Дин ДеБлуа"
+    },
+    {
+      "title": "Уроки фарси",
+      "ratingPositon": "245",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/1209777/",
+      "date_time": ", 2020, 2 ч 8 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Россия • драма  Режиссёр: Вадим Перельман"
+    },
+    {
+      "title": "Убойные каникулы",
+      "ratingPositon": "246",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/485261/",
+      "date_time": ", 2010, 1 ч 25 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Канада • комедия  Режиссёр: Илай Крэйг"
+    },
+    {
+      "title": "Хоббит: Битва пяти воинств",
+      "ratingPositon": "247",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/694633/",
+      "date_time": ", 2014, 2 ч 24 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Новая Зеландия • фэнтези  Режиссёр: Питер Джексон"
+    },
+    {
+      "title": "Убить Билла 2",
+      "ratingPositon": "248",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/47015/",
+      "date_time": ", 2004, 2 ч 17 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "США • боевик  Режиссёр: Квентин Тарантино"
+    },
+    {
+      "title": "Гараж",
+      "ratingPositon": "249",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/44467/",
+      "date_time": "1979, 1 ч 36 мин",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "СССР • драма  Режиссёр: Эльдар Рязанов"
+    },
+    {
+      "title": "Безумный Макс: Дорога ярости",
+      "ratingPositon": "250",
+      "rating": "Рейтинг Кинопоиска 7.2. топ 250",
+      "linkMovies": "https://www.kinopoisk.ru/film/453406/",
+      "date_time": ", 2015, 2 ч",
+      "countReviews": "Рейтинг Кинопоиска 7.2. топ 250",
+      "description": "Австралия • боевик  Режиссёр: Джордж Миллер"
+    }
+  ]
+}
